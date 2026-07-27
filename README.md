@@ -7,11 +7,7 @@ A modern and responsive fitness website designed to inspire people to begin and 
 **Website:** https://ujasutf.vercel.app
 
 ## 📸 Preview
-> [alt text](preview.png)
-
-```text
-preview.png
-```
+> [web-preview](preview.png)
 
 ---
 
