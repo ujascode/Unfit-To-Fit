@@ -4,7 +4,7 @@ A modern and responsive fitness website designed to inspire people to begin and 
 
 ## 🌐 Live Demo
 
-**Website:** https://utf.vercel.app
+**Website:** https://ujasutf.vercel.app
 
 ## 📸 Preview
 
